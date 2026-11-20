@@ -15,7 +15,7 @@ Her research focuses on decision-making under uncertainty, with particular inter
 
 Selected Publications
 ------
-1. Sainan Zhang, Erick Delage, and Huifu Xu. "<a href="http://arxiv.org/abs/2611.02059">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." Accepted in __Operations Research__, 2026, 
+1. Sainan Zhang, Erick Delage, and Huifu Xu. "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." __Operations Research__, 2026. 
   
 2. Jian Hu, Dali Zhang, Huifu Xu and Sainan Zhang, "<a href="https://link.springer.com/article/10.1007/s10107-024-02114-y">Distributional utility preference robust optimization models in multi-attribute decision making</a>." __Mathematical Programming__, 212: 519–565, 2025.
 
