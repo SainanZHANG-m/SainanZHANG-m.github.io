@@ -58,6 +58,10 @@ Investment, Conference on Systems Engineering Research, Arlington, April 2026.
 
 9. Utility Preference Robust Optimization with Moment-Type Information Structure, Department of Mathematics, HKBU, February 2024.
 
+**Conference Organization**
+
+1. Co-organizer, "Preference Learning and Preference Robust Optimization," International Symposium on Mathematical Programming (ISMP 2027), July 2027.
+
 Teaching Experience
 -------   
 1. Guest Lecturer, DNSC8394: Stochastic Programming, Department of Decision Sciences, George Washington University, Spring 2026  
