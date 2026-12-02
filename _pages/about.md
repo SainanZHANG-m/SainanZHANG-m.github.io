@@ -11,7 +11,19 @@ Sainan Zhang is a researcher in Operations Research and Optimization. She is cur
 
 She received her Ph.D. from Dalian University of Technology, China, under the supervision of <a href="https://faculty.dlut.edu.cn/1992011039/en/index/767669/list/index.htm">Prof. Liwei Zhang</a>. She also worked as a Postdoctoral Associate at George Washington University from September 2024 to June 2026, and as a Lecturer at Dongbei University of Finance and Economics from November 2019 to July 2021.
 
-Her research focuses on decision-making under uncertainty, with particular interests in preference robust optimization, preference elicitation, preference learning, and stochastic optimization. She develops mathematical models, reformulations, and scalable algorithms for optimization problems involving uncertainty, ambiguity, and risk. Her work has applications in revenue management and energy systems.
+## Research Interests
+
+- **Mathematical Optimization and Operations Research:** 
+  Stochastic optimization, robust optimization, quantitative stability, and statistical robustness.
+
+- **Preference Learning and Preference Robust Optimization:** 
+  Adaptive preference elicitation, decision-focused learning, and preference robust optimization under various risk measures.
+
+- **Business Analytics and Multi-Attribute Decision-Making:** 
+  Consumer preferences, recommendation systems, and pricing.
+
+- **Risk-Aware Optimization and Applications:** 
+  Risk-averse optimization, chance-constrained programming, energy systems, and transportation infrastructure investment.
 
 Selected Publications
 ------
