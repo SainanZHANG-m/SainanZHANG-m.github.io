@@ -13,17 +13,17 @@ She received her Ph.D. from Dalian University of Technology, China, under the su
 
 ## Research Interests
 
+- **Preference Learning and Preference Robust Optimization:** 
+  Adaptive preference elicitation and preference robust optimization under various risk measures.
+
 - **Mathematical Optimization and Operations Research:** 
   Stochastic optimization, robust optimization, quantitative stability, and statistical robustness.
-
-- **Preference Learning and Preference Robust Optimization:** 
-  Adaptive preference elicitation, decision-focused learning, and preference robust optimization under various risk measures.
 
 - **Business Analytics and Multi-Attribute Decision-Making:** 
   Consumer preferences, recommendation systems, and pricing.
 
 - **Risk-Aware Optimization and Applications:** 
-  Risk-averse optimization, chance-constrained programming, energy systems, and transportation infrastructure investment.
+  Risk-averse optimization, energy systems, and transportation infrastructure investment.
 
 Selected Publications
 ------
