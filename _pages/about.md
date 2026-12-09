@@ -29,7 +29,7 @@ She received her Ph.D. from Dalian University of Technology, China, under the su
 
 1. Our manuscript "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." with Huifu Xu and Hailin Sun, has been conditionally accepted in __Mathematics of Operations Research__, Dec 2026.
 
-2. Our manuscript "<a href="https://arxiv.org/abs/2503.23269">Modified Polyhedral Method to Elicit Shape-Free Utility and Reduction of Conservatism in Robust Optimization</a>." with Shaoyan Guo, Melvyn Sim, and Huifu Xu, received a minor revision at __Management Science__ (Second Round), Dec, 2026.
+2. Our manuscript "<a href="https://arxiv.org/abs/2503.23269">Modified Polyhedral Method to Elicit Shape-Free Utility and Reduction of Conservatism in Robust Optimization</a>." with Shaoyan Guo, Melvyn Sim, and Huifu Xu, received a minor revision at __Management Science__ (Second Round), Dec 2026.
 
 3. Our manuscript "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." has been published in __Operations Research__, Nov 2026.
 
