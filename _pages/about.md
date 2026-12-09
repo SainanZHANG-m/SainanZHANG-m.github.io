@@ -26,7 +26,7 @@ She received her Ph.D. from Dalian University of Technology, China, under the su
   Risk-averse optimization, energy systems, and transportation infrastructure investment.
 
 <h1 style="color: #0056B3;">News</h1>
-------
+
 1. Our manuscript "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." with Huifu Xu and Hailin Sun, has been conditionally accepted in __Mathematics of Operations Research__, Dec 2026.
 
 2. Our manuscript "<a href="https://arxiv.org/abs/2503.23269">Modified Polyhedral Method to Elicit Shape-Free Utility and Reduction of Conservatism in Robust Optimization</a>." with Shaoyan Guo, Melvyn Sim, and Huifu Xu, received a minor revision at __Management Science__ (Second Round), Dec, 2026.
