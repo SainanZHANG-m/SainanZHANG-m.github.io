@@ -25,7 +25,7 @@ She received her Ph.D. from Dalian University of Technology, China, under the su
 - **Risk-Aware Optimization and Applications:** 
   Risk-averse optimization, energy systems, and transportation infrastructure investment.
 
-<h2 style="color: #0000FF;">News</h2>
+<h2 style="color: #0000FF;">News (Dec 2026)</h2>
 
 1. Our manuscript "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." with Huifu Xu and Hailin Sun, has been conditionally accepted in __Mathematics of Operations Research__, Dec 2026.
 
