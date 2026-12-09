@@ -25,14 +25,13 @@ She received her Ph.D. from Dalian University of Technology, China, under the su
 - **Risk-Aware Optimization and Applications:** 
   Risk-averse optimization, energy systems, and transportation infrastructure investment.
 
-News
+<h1 style="color: #0056B3;">News</h1>
 ------
-1. Our manuscript ``Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation" with Huifu Xu and Hailin Sun has been conditionally accepted in __Mathematics of Operations Research__, Dec 2026.
+1. Our manuscript "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." with Huifu Xu and Hailin Sun, has been conditionally accepted in __Mathematics of Operations Research__, Dec 2026.
 
-2. Our manuscript ``Modified Polyhedral Method to Elicit Shape-Free Utility and Reduction of Conservatism in Robust Optimization", with Shaoyan Guo, Melvyn Sim, and Huifu Xu, received a minor revision at __Management Science__ (Second Round), Dec, 2026.
+2. Our manuscript "<a href="https://arxiv.org/abs/2503.23269">Modified Polyhedral Method to Elicit Shape-Free Utility and Reduction of Conservatism in Robust Optimization</a>." with Shaoyan Guo, Melvyn Sim, and Huifu Xu, received a minor revision at __Management Science__ (Second Round), Dec, 2026.
 
-3. Our manuscript ``Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall", has been published in __Operations Research__, Nov 2026.
-
+3. Our manuscript "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." has been published in __Operations Research__, Nov 2026.
 
 
 Selected Publications
@@ -57,7 +56,7 @@ Submitted Papers
 -------
 1. Sainan Zhang, Miguel Lejeune, and Payman Dehghanian. "<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5508618">Power Distribution Systems under Wildfire Risks: Chance-Constrained Model with Decision-Dependent Probabilities</a>." _Submitted_, 2025. 
    
-2. Sainan Zhang, Shaoyan Guo, Melvyn Sim, Huifu Xu. "<a href="https://arxiv.org/abs/2503.23269">Modified Polyhedral Method for Elicitation of Shape-Free Utility and Conservatism Reduction in Robust Optimization</a>." _Minor Revision at Management Science (Second Round)_, 2025. 
+2. Sainan Zhang, Shaoyan Guo, Melvyn Sim, Huifu Xu. "<a href="https://arxiv.org/abs/2503.23269">Modified Polyhedral Method to Elicit Shape-Free Utility and Reduction of Conservatism in Robust Optimization</a>." _Minor Revision at Management Science (Second Round)_, 2025. 
 
 Seminar Presentations
 -------
