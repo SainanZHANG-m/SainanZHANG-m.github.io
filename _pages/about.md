@@ -80,7 +80,6 @@ Investment, Conference on Systems Engineering Research, Arlington, April 2026.
 9. Utility Preference Robust Optimization with Moment-Type Information Structure, Department of Mathematics, HKBU, February 2024.
 
 <h2 style="color: #0000FF;">Conference Organization</h2>
--------  
 1. Session Co-organizer, "Preference Learning and Preference Robust Optimization," International Symposium on Mathematical Programming (ISMP 2027), Amsterdam, July 2027.
 
 Teaching Experience
