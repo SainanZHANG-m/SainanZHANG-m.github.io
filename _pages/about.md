@@ -94,10 +94,6 @@ Teaching Experience
 Reviewer of Journals
 -------
 Mathematical Programming; Journal of Optimization Theory and Applications; INFORMS Journal on Computing; European Journal of Operational Research; Computational Optimization and Applications; Optimization Letters; Computational Management Science
-   
-Awards
--------
-The National Scholarship, 2018.11, 2012.11
 
 Contact me
 ------
