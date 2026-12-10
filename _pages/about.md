@@ -56,7 +56,10 @@ Submitted Papers
 -------
 1. Sainan Zhang, Miguel Lejeune, and Payman Dehghanian. "<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5508618">Power Distribution Systems under Wildfire Risks: Chance-Constrained Model with Decision-Dependent Probabilities</a>." _Submitted_, 2025. 
    
-2. Sainan Zhang, Shaoyan Guo, Melvyn Sim, Huifu Xu. "<a href="https://arxiv.org/abs/2503.23269">Modified Polyhedral Method to Elicit Shape-Free Utility and Reduction of Conservatism in Robust Optimization</a>." _Minor Revision at Management Science (Second Round)_, 2025. 
+2. Sainan Zhang, Shaoyan Guo, Melvyn Sim, Huifu Xu. "<a href="https://arxiv.org/abs/2503.23269">Modified Polyhedral Method to Elicit Shape-Free Utility and Reduction of Conservatism in Robust Optimization</a>." _Minor Revision at Management Science (Second Round)_, 2025.
+
+<h2 style="color: #0000FF;">Conference Organization</h2>
+1. Session Co-organizer, "Preference Learning and Preference Robust Optimization," International Symposium on Mathematical Programming (ISMP 2027), Amsterdam, July 2027.
 
 Seminar Presentations
 -------
@@ -79,9 +82,6 @@ Investment, Conference on Systems Engineering Research, Arlington, April 2026.
 
 9. Utility Preference Robust Optimization with Moment-Type Information Structure, Department of Mathematics, HKBU, February 2024.
 
-<h2 style="color: #0000FF;">Conference Organization</h2>
-1. Session Co-organizer, "Preference Learning and Preference Robust Optimization," International Symposium on Mathematical Programming (ISMP 2027), Amsterdam, July 2027.
-
 Teaching Experience
 -------   
 1. Guest Lecturer, DNSC8394: Stochastic Programming, Department of Decision Sciences, George Washington University, Spring 2026  
@@ -97,11 +97,7 @@ Mathematical Programming; Journal of Optimization Theory and Applications; INFOR
    
 Awards
 -------
-1. Excellent Graduate in Dalian University of Technology, 2019
-
-2. The National Scholarship, 2018.11
-
-3. The National Scholarship, 2012.11
+The National Scholarship, 2018.11, 2012.11
 
 Contact me
 ------
