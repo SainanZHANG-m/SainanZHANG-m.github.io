@@ -53,22 +53,22 @@ a, a:visited, a:hover {
 
 /* Increase page width */
 #main {
-  max-width: 1500px;
-  padding-left: 2%;
-  padding-right: 2%;
+  max-width: 1350px;
+  padding-left: 4%;
+  padding-right: 4%;
 }
 
 /* Increase navigation bar width */
 .masthead__inner-wrap {
-  max-width: 1500px;
-  padding-left: 2%;
-  padding-right: 2%;
+  max-width: 1350px;
+  padding-left: 4%;
+  padding-right: 4%;
 }
 
 /* Reduce right whitespace */
 @media (min-width: 64em) {
   .page {
-    padding-right: 2%;
+    padding-right: 4%;
   }
 }
 
