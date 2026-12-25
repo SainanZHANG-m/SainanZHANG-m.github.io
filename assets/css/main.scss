@@ -51,24 +51,21 @@ a, a:visited, a:hover {
   }
 }
 
-/* Increase page width */
 #main {
-  max-width: 1350px;
-  padding-left: 4%;
-  padding-right: 4%;
+  max-width: 1280px;
+  padding-left: 5%;
+  padding-right: 5%;
 }
 
-/* Increase navigation bar width */
 .masthead__inner-wrap {
-  max-width: 1350px;
-  padding-left: 4%;
-  padding-right: 4%;
+  max-width: 1280px;
+  padding-left: 5%;
+  padding-right: 5%;
 }
 
-/* Reduce right whitespace */
 @media (min-width: 64em) {
   .page {
-    padding-right: 4%;
+    padding-right: 8%;
   }
 }
 
