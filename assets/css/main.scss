@@ -43,3 +43,33 @@
 a, a:visited, a:hover {
     color: #0000FF !important;
 }
+
+/* Reduce overall font size */
+@media (min-width: 48em) {
+  html {
+    font-size: 16px;
+  }
+}
+
+/* Reduce line spacing */
+.page__content {
+  line-height: 1.4;
+}
+
+/* Reduce paragraph spacing */
+.page__content p {
+  margin-bottom: 0.7em;
+}
+
+/* Reduce list spacing */
+.page__content li {
+  margin-bottom: 0.3em;
+}
+
+/* Reduce heading spacing */
+.page__content h2 {
+  font-size: 1.3em;
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+  padding-bottom: 0.3em;
+}
