@@ -68,7 +68,9 @@ Submitted Papers
 
 Seminar Presentations
 -------
-1. <h2 style="color: #0000FF;">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</h2>, International Symposium on Mathematical Programming (ISMP 2027), Amsterdam, July 2027. **(Upcoming)**
+1. <span style="color: #0000FF;">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</span>, International Symposium on Mathematical Programming (ISMP 2027), Amsterdam, July 2027. **(Upcoming)**
+
+2. Bilevel Optimization with Convex User Equilibrium Model: Reformulation and Application to Infrastructure Investment, Conference on Systems Engineering Research, Arlington, April 2026.
  
 2. Bilevel Optimization with Convex User Equilibrium Model: Reformulation and Application to Infrastructure
 Investment, Conference on Systems Engineering Research, Arlington, April 2026.
