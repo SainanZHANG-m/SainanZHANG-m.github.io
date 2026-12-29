@@ -66,7 +66,7 @@ Submitted Papers
 
 Conference Organization
 -------
-1. Session Co-organizer, "<span style="color: #0000FF;">Preference Learning and Preference Robust Optimization</span>," International Symposium on Mathematical Programming (<span style="color: #0000FF;">ISMP 2027</span>), Amsterdam, July 2027. **(Upcoming)**
+1. Session Co-organizer, "<span style="color: #0000FF;">Preference Learning and Preference Robust Optimization</span>," International Symposium on Mathematical Programming (<span style="color: #0000FF;">ISMP 2027</span>), Amsterdam, July 2027. **Upcoming**
  
 Seminar Presentations
 -------
