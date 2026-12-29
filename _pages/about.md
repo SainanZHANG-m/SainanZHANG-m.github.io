@@ -32,6 +32,7 @@ She received her Ph.D. from Dalian University of Technology, China, under the su
   Risk-averse optimization, energy systems, and transportation infrastructure investment.
 
 <h2 style="color: #0000FF;">News (Dec 2026)</h2>
+------
 1. Our manuscript "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." with Huifu Xu and Hailin Sun, has been conditionally accepted in __Mathematics of Operations Research__, Dec 2026.
 
 2. Our manuscript "<a href="https://arxiv.org/abs/2503.23269">Modified Polyhedral Method to Elicit Shape-Free Utility and Reduction of Conservatism in Robust Optimization</a>." with Shaoyan Guo, Melvyn Sim, and Huifu Xu, received a minor revision at __Management Science__ (Second Round), Dec 2026.
@@ -64,11 +65,12 @@ Submitted Papers
 2. Sainan Zhang, Miguel Lejeune, and Payman Dehghanian. "<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5508618">Power Distribution Systems under Wildfire Risks: Chance-Constrained Model with Decision-Dependent Probabilities</a>." _Submitted_, 2025. 
 
 <h2 style="color: #0000FF;">Conference Organization</h2>
+------
 1. Session Co-organizer, "Preference Learning and Preference Robust Optimization," International Symposium on Mathematical Programming (ISMP 2027), Amsterdam, July 2027.
 
 Seminar Presentations
 -------
-1. <span style="color: #0000FF;">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</span>, International Symposium on Mathematical Programming (ISMP 2027), Amsterdam, July 2027. **(Upcoming)**
+1. <span style="color: #0000FF;">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</span>, International Symposium on Mathematical Programming (ISMP 2027), Amsterdam, July 2027. **Upcoming**
 
 2. Bilevel Optimization with Convex User Equilibrium Model: Reformulation and Application to Infrastructure Investment, Conference on Systems Engineering Research, Arlington, April 2026.
  
