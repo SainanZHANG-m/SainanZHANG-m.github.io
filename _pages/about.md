@@ -64,9 +64,9 @@ Submitted Papers
    
 2. Sainan Zhang, Miguel Lejeune, and Payman Dehghanian. "<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5508618">Power Distribution Systems under Wildfire Risks: Chance-Constrained Model with Decision-Dependent Probabilities</a>." _Submitted_, 2025. 
 
-<h2 style="color: #0000FF;">Conference Organization</h2>
-
-1. Session Co-organizer, "Preference Learning and Preference Robust Optimization," International Symposium on Mathematical Programming (ISMP 2027), Amsterdam, July 2027.
+Conference Organization
+-------
+1. Session Co-organizer, "<span style="color: #0000FF;">Preference Learning and Preference Robust Optimization</span>," International Symposium on Mathematical Programming (<span style="color: #0000FF;">ISMP 2027</span>), Amsterdam, July 2027.
 
 Seminar Presentations
 -------
