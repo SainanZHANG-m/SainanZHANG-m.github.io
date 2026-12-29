@@ -41,16 +41,17 @@
 @import "print";
 /* Link color */
 a, a:visited, a:hover {
-    color: #0000FF !important;
+  color: #0000FF !important;
 }
 
 /* Overall font size */
 @media (min-width: 48em) {
   html {
-    font-size: 15px;
+    font-size: 14px;
   }
 }
 
+/* Main layout */
 #main {
   max-width: 1350px;
   padding-left: 4%;
@@ -71,7 +72,8 @@ a, a:visited, a:hover {
 
 /* Main text */
 .page__content {
-  line-height: 1.35;
+  font-size: 1rem;
+  line-height: 1.4;
 }
 
 /* Paragraph spacing */
@@ -86,13 +88,27 @@ a, a:visited, a:hover {
 
 /* Section headings */
 .page__content h2 {
-  font-size: 1.25em;
+  font-size: 1.2em;
   margin-top: 0.9em;
   margin-bottom: 0.4em;
   padding-bottom: 0.2em;
 }
 
+/* Subsection headings */
+.page__content h3 {
+  font-size: 1.1em;
+  margin-top: 0.8em;
+  margin-bottom: 0.3em;
+}
+
 /* Page title */
 .page__title {
-  font-size: 1.6em;
+  font-size: 1.5rem;
+}
+
+/* Sidebar */
+@media (min-width: 64em) {
+  .sidebar {
+    font-size: 13px;
+  }
 }
