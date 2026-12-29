@@ -32,11 +32,13 @@ She received her Ph.D. from Dalian University of Technology, China, under the su
   Risk-averse optimization, energy systems, and transportation infrastructure investment.
 
 <h2 style="color: #0000FF;">News (Dec 2026)</h2>
-1. Our manuscript "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." with Huifu Xu and Hailin Sun, has been conditionally accepted in __Mathematics of Operations Research__, Dec 2026.
+1. 
 
-2. Our manuscript "<a href="https://arxiv.org/abs/2503.23269">Modified Polyhedral Method to Elicit Shape-Free Utility and Reduction of Conservatism in Robust Optimization</a>." with Shaoyan Guo, Melvyn Sim, and Huifu Xu, received a minor revision at __Management Science__ (Second Round), Dec 2026.
+2. Our manuscript "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." with Huifu Xu and Hailin Sun, has been conditionally accepted in __Mathematics of Operations Research__, Dec 2026.
 
-3. Our manuscript "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." with Erick Delage and Huifu Xu, has been published in __Operations Research__, Nov 2026.
+3. Our manuscript "<a href="https://arxiv.org/abs/2503.23269">Modified Polyhedral Method to Elicit Shape-Free Utility and Reduction of Conservatism in Robust Optimization</a>." with Shaoyan Guo, Melvyn Sim, and Huifu Xu, received a minor revision at __Management Science__ (Second Round), Dec 2026.
+
+4. Our manuscript "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." with Erick Delage and Huifu Xu, has been published in __Operations Research__, Nov 2026.
 
 
 Selected Publications
@@ -69,24 +71,26 @@ Submitted Papers
 
 Seminar Presentations
 -------
-1. Bilevel Optimization with Convex User Equilibrium Model: Reformulation and Application to Infrastructure
+1. Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall, International Symposium on Mathematical Programming (ISMP 2027), Amsterdam, July 2027. **(Upcoming)**
+ 
+2. Bilevel Optimization with Convex User Equilibrium Model: Reformulation and Application to Infrastructure
 Investment, Conference on Systems Engineering Research, Arlington, April 2026.
 
-2. Power Distribution Systems under Wildfire Risks: Chance-Constrained Model with Decision-Dependent Probabilities, 2026 INFORMS Optimization Society Conference, Atlanta, March 2026.
+3. Power Distribution Systems under Wildfire Risks: Chance-Constrained Model with Decision-Dependent Probabilities, 2026 INFORMS Optimization Society Conference, Atlanta, March 2026.
   
-3. Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall, ICCOPT 2025, Los Angeles, July 2025.
+4. Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall, ICCOPT 2025, Los Angeles, July 2025.
 
-4. Application of Chance-Constrained Optimization with Decision-Dependent Probabilities to Power Distribution Systems, SIAM DMV Conference on Applied Mathematics, Baltimore, April 2025.
+5. Application of Chance-Constrained Optimization with Decision-Dependent Probabilities to Power Distribution Systems, SIAM DMV Conference on Applied Mathematics, Baltimore, April 2025.
    
-5. New Chance-Constrained Model with Decision-Dependent Probabilities with Application in Power System, Department of Systems Engineering and Operations Research, GMU, April 2025.
+6. New Chance-Constrained Model with Decision-Dependent Probabilities with Application in Power System, Department of Systems Engineering and Operations Research, GMU, April 2025.
 
-6. Wildfire-Driven Distribution System Operation: New Chance-Constrained Model with Decision-Dependent Probabilities, BAAICB Conference, Washington DC, March 2025.
+7. Wildfire-Driven Distribution System Operation: New Chance-Constrained Model with Decision-Dependent Probabilities, BAAICB Conference, Washington DC, March 2025.
  
-7. Preference Robust Optimization When Information on Utility is Incomplete, Department of Decision Sciences, GWU, February 2025.
+8. Preference Robust Optimization When Information on Utility is Incomplete, Department of Decision Sciences, GWU, February 2025.
 
-8. Utility Preference Robust Optimization with Moment-Type Information Structure, Department of Mathematics, GWU, November 2024.
+9. Utility Preference Robust Optimization with Moment-Type Information Structure, Department of Mathematics, GWU, November 2024.
 
-9. Utility Preference Robust Optimization with Moment-Type Information Structure, Department of Mathematics, HKBU, February 2024.
+10. Utility Preference Robust Optimization with Moment-Type Information Structure, Department of Mathematics, HKBU, February 2024.
 
 Teaching Experience
 -------   
