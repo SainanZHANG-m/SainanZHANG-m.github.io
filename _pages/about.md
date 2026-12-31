@@ -40,31 +40,45 @@ Previously, she was a Postdoctoral Associate at The George Washington University
 
 3. Nov 2026 — Our paper "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." with Erick Delage and Huifu Xu, has been published in __Operations Research__.
 
-Selected Publications
+<style>
+.publications li {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.publications a {
+    color: #24558A;
+    text-decoration: none;
+}
+
+.publications a:hover {
+    text-decoration: underline;
+}
+</style>
 ------
 <small><em>Representative papers are marked with a star (&#9733;).</em></small>
 
-1. **Sainan Zhang**, Huifu Xu, Hailin Sun. "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." Conditional accepted in __Mathematics of Operations Research__, 2026.
+1. Sainan Zhang, Huifu Xu, Hailin Sun. "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." Conditional accepted in __Mathematics of Operations Research__, 2026.
   
-2. &#9733; **Sainan Zhang**, Erick Delage, and Huifu Xu. "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." __Operations Research__, 2026. 
+2. &#9733; Sainan Zhang, Erick Delage, and Huifu Xu. "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." __Operations Research__, 2026. 
   
-3. Jian Hu, Dali Zhang, Huifu Xu and **Sainan Zhang**, "<a href="https://link.springer.com/article/10.1007/s10107-024-02114-y">Distributional utility preference robust optimization models in multi-attribute decision making</a>." __Mathematical Programming__, 212: 519–565, 2025.
+3. Jian Hu, Dali Zhang, Huifu Xu and Sainan Zhang, "<a href="https://link.springer.com/article/10.1007/s10107-024-02114-y">Distributional utility preference robust optimization models in multi-attribute decision making</a>." __Mathematical Programming__, 212: 519–565, 2025.
 
-4. Qiong Wu, Wei Wang, **Sainan Zhang**, and Huifu Xu. "<a href="https://www.sciencedirect.com/science/article/abs/pii/S0377221724008518">Bi-Attribute Utility Preference Robust Optimization: A Continuous Piecewise Linear Approximation Approach</a>." __European Journal of Operational Research__, 323(1):170-191, 2025.
+4. Qiong Wu, Wei Wang, Sainan Zhang, and Huifu Xu. "<a href="https://www.sciencedirect.com/science/article/abs/pii/S0377221724008518">Bi-Attribute Utility Preference Robust Optimization: A Continuous Piecewise Linear Approximation Approach</a>." __European Journal of Operational Research__, 323(1):170-191, 2025.
 
-5. &#9733; Shaoyan Guo, Huifu Xu, **Sainan Zhang** (alphabetical), "<a href="https://pubsonline.informs.org/doi/10.1287/opre.2023.2464">Utility Preference Robust Optimization with Moment-Type Information Structure</a>." __Operations Research__, 72(5):2241-2261, 2024.
+5. &#9733; Shaoyan Guo, Huifu Xu, Sainan Zhang (alphabetical), "<a href="https://pubsonline.informs.org/doi/10.1287/opre.2023.2464">Utility Preference Robust Optimization with Moment-Type Information Structure</a>." __Operations Research__, 72(5):2241-2261, 2024.
 
-6. **Sainan Zhang**, Shaoyan Guo, Liwei Zhang, Hongwei Zhang. "<a href="https://www.sciencedirect.com/science/article/pii/S0022247X20307265">On Distributionally Robust Optimization Problems with k-th Order Stochastic Dominance Constraints Induced by Full Random Quadratic Recourse</a>." __Journal of Mathematical Analysis and Applications__, 493(2), 124564, 2021.
+6. Sainan Zhang, Shaoyan Guo, Liwei Zhang, Hongwei Zhang. "<a href="https://www.sciencedirect.com/science/article/pii/S0022247X20307265">On Distributionally Robust Optimization Problems with k-th Order Stochastic Dominance Constraints Induced by Full Random Quadratic Recourse</a>." __Journal of Mathematical Analysis and Applications__, 493(2), 124564, 2021.
 
-7. **Sainan Zhang**, Shaoyan Guo, Liwei Zhang, Hongwei Zhang. "<a href="https://www.sciencedirect.com/science/article/pii/S0022247X19310807">Quantitative Stability of Two Stage Distributionally Robust Risk Optimization Problem with Full Random Linear Semi-Definite Recourse</a>." __Journal of Mathematical Analysis and Applications__, 485(2), 123812, 2020.
+7. Sainan Zhang, Shaoyan Guo, Liwei Zhang, Hongwei Zhang. "<a href="https://www.sciencedirect.com/science/article/pii/S0022247X19310807">Quantitative Stability of Two Stage Distributionally Robust Risk Optimization Problem with Full Random Linear Semi-Definite Recourse</a>." __Journal of Mathematical Analysis and Applications__, 485(2), 123812, 2020.
 
-8. **Sainan Zhang**, Shaoyan Guo, Hongwei Zhang, Liwei Zhang. "<a href="https://www.tandfonline.com/doi/10.1080/02331934.2019.1602833">Quantitative Stability of Full Random Two Stage Problems with Quadratic Recourse</a>." __Optimization__, 68(8):1551-1576, 2019.
+8. Sainan Zhang, Shaoyan Guo, Hongwei Zhang, Liwei Zhang. "<a href="https://www.tandfonline.com/doi/10.1080/02331934.2019.1602833">Quantitative Stability of Full Random Two Stage Problems with Quadratic Recourse</a>." __Optimization__, 68(8):1551-1576, 2019.
 
 Submitted Papers
 -------
-1. &#9733; **Sainan Zhang**, Shaoyan Guo, Melvyn Sim, and Huifu Xu. "<a href="https://arxiv.org/abs/2503.23269">Adaptive Utility Elicitation for Robust Decision Making</a>." _Resubmitted to Management Science following a second-round minor revision_, 2026.
+1. &#9733; Sainan Zhang, Shaoyan Guo, Melvyn Sim, and Huifu Xu. "<a href="https://arxiv.org/abs/2503.23269">Adaptive Utility Elicitation for Robust Decision Making</a>." _Resubmitted to Management Science following a second-round minor revision_, 2026.
    
-2. **Sainan Zhang**, Miguel Lejeune, and Payman Dehghanian. "<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5508618">Power Distribution Systems under Wildfire Risks: Chance-Constrained Model with Decision-Dependent Probabilities</a>." _Submitted_, 2025. 
+2. Sainan Zhang, Miguel Lejeune, and Payman Dehghanian. "<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5508618">Power Distribution Systems under Wildfire Risks: Chance-Constrained Model with Decision-Dependent Probabilities</a>." _Submitted_, 2025. 
 
 Conference Organization
 -------
