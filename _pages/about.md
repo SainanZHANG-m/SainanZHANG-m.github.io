@@ -20,17 +20,19 @@ Previously, she was a Postdoctoral Associate at The George Washington University
 
 ## Research Interests
 
-- **Preference Learning and Preference Robust Optimization:** 
-  Adaptive preference elicitation and preference robust optimization under various risk measures.
+- **Preference Learning and Preference Robust Optimization:**
+  Adaptive preference elicitation and preference robust optimization
+  under various risk measures.
 
-- **Stochastic and Robust Optimization:** 
-  Stochastic optimization, robust optimization, quantitative stability, and statistical robustness.
+- **Statistical Robustness:**
+  Robustness of stochastic optimization models and machine learning
+  estimators with respect to data perturbations.
 
-- **Business Analytics and Multi-Attribute Decision-Making:** 
-  Consumer preferences, recommendation systems, and pricing.
+- **Business Analytics and Multi-Attribute Decision-Making:**
+  Consumer preferences, recommender systems, and pricing.
 
-- **Risk-Aware Optimization and Applications:** 
-  Risk-averse optimization, energy systems, and transportation infrastructure investment.
+She has also worked on applications of risk-aware optimization
+in energy systems and transportation infrastructure investment.
 
 <h2 style="color: #0000FF;">News</h2>
 
