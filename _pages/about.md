@@ -34,9 +34,9 @@ Previously, she was a Postdoctoral Associate at The George Washington University
 
 <h2 style="color: #0000FF;">News</h2>
 
-1. Dec 2026 — Our paper "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." with Huifu Xu and Hailin Sun, has been conditionally accepted by __Mathematics of Operations Research__.
+1. Dec 2026 — Our paper "<a href="https://arxiv.org/abs/2503.23269">Adaptive Utility Elicitation for Robust Decision Making</a>." with Shaoyan Guo, Melvyn Sim, and Huifu Xu, has been resubmitted to __Management Science__ following a second-round minor revision.
 
-2. Dec 2026 — Our paper "<a href="https://arxiv.org/abs/2503.23269">Adaptive Utility Elicitation for Robust Decision Making</a>." with Shaoyan Guo, Melvyn Sim, and Huifu Xu, has been resubmitted to __Management Science__ following a second-round minor revision.
+2. Dec 2026 — Our paper "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." with Huifu Xu and Hailin Sun, has been conditionally accepted by __Mathematics of Operations Research__.
 
 3. Nov 2026 — Our paper "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." with Erick Delage and Huifu Xu, has been published in __Operations Research__.
 
