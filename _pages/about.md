@@ -41,20 +41,22 @@ Previously, she was a Postdoctoral Associate at The George Washington University
 3. Nov 2026 — Our paper "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." with Erick Delage and Huifu Xu, has been published in __Operations Research__.
 
 <style>
-.publications li {
-    margin-bottom: 20px;
+ol li {
+    margin-bottom: 16px;
     line-height: 1.6;
 }
 
-.publications a {
+ol li a {
     color: #24558A;
     text-decoration: none;
 }
 
-.publications a:hover {
+ol li a:hover {
     text-decoration: underline;
 }
 </style>
+
+Selected Publications
 ------
 <small><em>Representative papers are marked with a star (&#9733;).</em></small>
 
