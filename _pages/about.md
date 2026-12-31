@@ -16,14 +16,14 @@ She is also fortunate to work with
 <a href="https://tintin.hec.ca/pages/erick.delage">Prof. Erick Delage</a> and
 <a href="https://discovery.nus.edu.sg/768-melvyn-sim">Prof. Melvyn Sim</a>.
 
-She received her Ph.D. from Dalian University of Technology, China, under the supervision of <a href="https://faculty.dlut.edu.cn/1992011039/en/index/767669/list/index.htm">Prof. Liwei Zhang</a>. She also worked as a Postdoctoral Associate at George Washington University from September 2024 to June 2026, and as a Lecturer at Dongbei University of Finance and Economics from November 2019 to July 2021.
+Previously, she was a Postdoctoral Associate at The George Washington University from September 2024 to June 2026, and a Lecturer at Dongbei University of Finance and Economics from November 2019 to July 2021. She received her Ph.D. in Operations Research and Control Theory from Dalian University of Technology under the supervision of <a href="https://faculty.dlut.edu.cn/1992011039/en/index/767669/list/index.htm">Prof. Liwei Zhang</a>. 
 
 ## Research Interests
 
 - **Preference Learning and Preference Robust Optimization:** 
   Adaptive preference elicitation and preference robust optimization under various risk measures.
 
-- **Mathematical Optimization and Operations Research:** 
+- **Stochastic and Robust Optimization:** 
   Stochastic optimization, robust optimization, quantitative stability, and statistical robustness.
 
 - **Business Analytics and Multi-Attribute Decision-Making:** 
@@ -32,38 +32,38 @@ She received her Ph.D. from Dalian University of Technology, China, under the su
 - **Risk-Aware Optimization and Applications:** 
   Risk-averse optimization, energy systems, and transportation infrastructure investment.
 
-<h2 style="color: #0000FF;">News (Dec 2026)</h2>
+<h2 style="color: #0000FF;">News</h2>
 
-1. Our manuscript "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." with Huifu Xu and Hailin Sun, has been conditionally accepted in __Mathematics of Operations Research__, Dec 2026.
+1. Dec 2026 — Our paper "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." with Huifu Xu and Hailin Sun, has been conditionally accepted by __Mathematics of Operations Research__.
 
-2. Our manuscript "<a href="https://arxiv.org/abs/2503.23269">Modified Polyhedral Method to Elicit Shape-Free Utility and Reduction of Conservatism in Robust Optimization</a>." with Shaoyan Guo, Melvyn Sim, and Huifu Xu, received a minor revision at __Management Science__ (Second Round), Dec 2026.
+2. Dec 2026 — Our paper "<a href="https://arxiv.org/abs/2503.23269">Adaptive Utility Elicitation for Robust Decision Making</a>." with Shaoyan Guo, Melvyn Sim, and Huifu Xu, has been resubmitted to __Management Science__ following a second-round minor revision.
 
-3. Our manuscript "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." with Erick Delage and Huifu Xu, has been published in __Operations Research__, Nov 2026.
-
+3. Nov 2026 — Our paper "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." with Erick Delage and Huifu Xu, has been published in __Operations Research__.
 
 Selected Publications
+<small><em>Representative papers are marked with a star (&#9733;).</em></small>
 ------
-1. Sainan Zhang, Huifu Xu, Hailin Sun. "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." Conditional accepted in __Mathematics of Operations Research__, 2026.
+1. **Sainan Zhang**, Huifu Xu, Hailin Sun. "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." Conditional accepted in __Mathematics of Operations Research__, 2026.
   
-2. Sainan Zhang, Erick Delage, and Huifu Xu. "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." __Operations Research__, 2026. 
+2. &#9733; **Sainan Zhang**, Erick Delage, and Huifu Xu. "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." __Operations Research__, 2026. 
   
-3. Jian Hu, Dali Zhang, Huifu Xu and Sainan Zhang, "<a href="https://link.springer.com/article/10.1007/s10107-024-02114-y">Distributional utility preference robust optimization models in multi-attribute decision making</a>." __Mathematical Programming__, 212: 519–565, 2025.
+3. Jian Hu, Dali Zhang, Huifu Xu and **Sainan Zhang**, "<a href="https://link.springer.com/article/10.1007/s10107-024-02114-y">Distributional utility preference robust optimization models in multi-attribute decision making</a>." __Mathematical Programming__, 212: 519–565, 2025.
 
-4. Qiong Wu, Wei Wang, Sainan Zhang, and Huifu Xu. "<a href="https://www.sciencedirect.com/science/article/abs/pii/S0377221724008518">Bi-Attribute Utility Preference Robust Optimization: A Continuous Piecewise Linear Approximation Approach</a>." __European Journal of Operational Research__, 323(1):170-191, 2025.
+4. Qiong Wu, Wei Wang, **Sainan Zhang**, and Huifu Xu. "<a href="https://www.sciencedirect.com/science/article/abs/pii/S0377221724008518">Bi-Attribute Utility Preference Robust Optimization: A Continuous Piecewise Linear Approximation Approach</a>." __European Journal of Operational Research__, 323(1):170-191, 2025.
 
-5. Shaoyan Guo, Huifu Xu, Sainan Zhang (alphabetical), "<a href="https://pubsonline.informs.org/doi/10.1287/opre.2023.2464">Utility Preference Robust Optimization with Moment-Type Information Structure</a>." __Operations Research__, 72(5):2241-2261, 2024.
+5. &#9733; Shaoyan Guo, Huifu Xu, **Sainan Zhang** (alphabetical), "<a href="https://pubsonline.informs.org/doi/10.1287/opre.2023.2464">Utility Preference Robust Optimization with Moment-Type Information Structure</a>." __Operations Research__, 72(5):2241-2261, 2024.
 
-6. Sainan Zhang, Shaoyan Guo, Liwei Zhang, Hongwei Zhang. "<a href="https://www.sciencedirect.com/science/article/pii/S0022247X20307265">On Distributionally Robust Optimization Problems with k-th Order Stochastic Dominance Constraints Induced by Full Random Quadratic Recourse</a>." __Journal of Mathematical Analysis and Applications__, 493(2), 124564, 2021.
+6. **Sainan Zhang**, Shaoyan Guo, Liwei Zhang, Hongwei Zhang. "<a href="https://www.sciencedirect.com/science/article/pii/S0022247X20307265">On Distributionally Robust Optimization Problems with k-th Order Stochastic Dominance Constraints Induced by Full Random Quadratic Recourse</a>." __Journal of Mathematical Analysis and Applications__, 493(2), 124564, 2021.
 
-7. Sainan Zhang, Shaoyan Guo, Liwei Zhang, Hongwei Zhang. "<a href="https://www.sciencedirect.com/science/article/pii/S0022247X19310807">Quantitative Stability of Two Stage Distributionally Robust Risk Optimization Problem with Full Random Linear Semi-Definite Recourse</a>." __Journal of Mathematical Analysis and Applications__, 485(2), 123812, 2020.
+7. **Sainan Zhang**, Shaoyan Guo, Liwei Zhang, Hongwei Zhang. "<a href="https://www.sciencedirect.com/science/article/pii/S0022247X19310807">Quantitative Stability of Two Stage Distributionally Robust Risk Optimization Problem with Full Random Linear Semi-Definite Recourse</a>." __Journal of Mathematical Analysis and Applications__, 485(2), 123812, 2020.
 
-8. Sainan Zhang, Shaoyan Guo, Hongwei Zhang, Liwei Zhang. "<a href="https://www.tandfonline.com/doi/10.1080/02331934.2019.1602833">Quantitative Stability of Full Random Two Stage Problems with Quadratic Recourse</a>." __Optimization__, 68(8):1551-1576, 2019.
+8. **Sainan Zhang**, Shaoyan Guo, Hongwei Zhang, Liwei Zhang. "<a href="https://www.tandfonline.com/doi/10.1080/02331934.2019.1602833">Quantitative Stability of Full Random Two Stage Problems with Quadratic Recourse</a>." __Optimization__, 68(8):1551-1576, 2019.
 
 Submitted Papers
 -------
-1. Sainan Zhang, Shaoyan Guo, Melvyn Sim, and Huifu Xu. "<a href="https://arxiv.org/abs/2503.23269">Adaptive Utility Elicitation for Robust Decision Making</a>." _Resubmitted to Management Science following a second-round minor revision_, 2026.
+1. &#9733; **Sainan Zhang**, Shaoyan Guo, Melvyn Sim, and Huifu Xu. "<a href="https://arxiv.org/abs/2503.23269">Adaptive Utility Elicitation for Robust Decision Making</a>." _Resubmitted to Management Science following a second-round minor revision_, 2026.
    
-2. Sainan Zhang, Miguel Lejeune, and Payman Dehghanian. "<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5508618">Power Distribution Systems under Wildfire Risks: Chance-Constrained Model with Decision-Dependent Probabilities</a>." _Submitted_, 2025. 
+2. **Sainan Zhang**, Miguel Lejeune, and Payman Dehghanian. "<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5508618">Power Distribution Systems under Wildfire Risks: Chance-Constrained Model with Decision-Dependent Probabilities</a>." _Submitted_, 2025. 
 
 Conference Organization
 -------
@@ -96,12 +96,11 @@ Investment, Conference on Systems Engineering Research, Arlington, April 2026.
 
 Teaching Experience
 -------   
-1. Guest Lecturer, DNSC8394: Stochastic Programming, Department of Decision Sciences, George Washington University, Spring 2026  
+1. Instructor, Calculus II, Dongbei University of Finance and Economics, Spring 2021, Spring 2020
+2. Instructor, Calculus I, Dongbei University of Finance and Economics, Fall 2020 
+3. Guest Lecturer, DNSC8394: Stochastic Programming, Department of Decision Sciences, George Washington University, Spring 2026  
  Guest lecture on Boolean reformulation methods for chance-constrained programs
-2. Teaching Assistant, SEEM5390: Stochastic Optimization and Risk Management, Chinese University of Hong Kong, Spring 2023
-3. Instructor, Calculus II, Dongbei University of Finance and Economics, Spring 2021, Spring 2020
-4. Instructor, Calculus I, Dongbei University of Finance and Economics, Fall 2020
-   
+4. Teaching Assistant, SEEM5390: Stochastic Optimization and Risk Management, Chinese University of Hong Kong, Spring 2023
 
 Reviewer of Journals
 -------
@@ -111,4 +110,4 @@ Contact me
 ------
 Email: snzhang.m@gmail.com
 
-_Updated on Dec 29, 2026_
+_Updated on Dec 31, 2026_
