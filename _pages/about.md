@@ -16,7 +16,7 @@ She is also fortunate to work with
 <a href="https://tintin.hec.ca/pages/erick.delage">Prof. Erick Delage</a> and
 <a href="https://discovery.nus.edu.sg/768-melvyn-sim">Prof. Melvyn Sim</a>.
 
-Previously, she was a Postdoctoral Associate at The George Washington University from September 2024 to June 2026, and a Lecturer at Dongbei University of Finance and Economics from November 2019 to July 2021. She received her Ph.D. in Operations Research and Control Theory from Dalian University of Technology under the supervision of <a href="https://faculty.dlut.edu.cn/1992011039/en/index/767669/list/index.htm">Prof. Liwei Zhang</a>. 
+Previously, she was a Postdoctoral Associate at The George Washington University from September 2024 to June 2026, and a Lecturer at Dongbei University of Finance and Economics from November 2019 to July 2021. She received her Ph.D. in Operations Research from Dalian University of Technology under the supervision of <a href="https://faculty.dlut.edu.cn/1992011039/en/index/767669/list/index.htm">Prof. Liwei Zhang</a>. 
 
 ## Research Interests
 
