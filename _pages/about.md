@@ -41,8 +41,9 @@ Previously, she was a Postdoctoral Associate at The George Washington University
 3. Nov 2026 — Our paper "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." with Erick Delage and Huifu Xu, has been published in __Operations Research__.
 
 Selected Publications
-<small><em>Representative papers are marked with a star (&#9733;).</em></small>
 ------
+<small><em>Representative papers are marked with a star (&#9733;).</em></small>
+
 1. **Sainan Zhang**, Huifu Xu, Hailin Sun. "<a href="https://arxiv.org/abs/2406.10555">Statistical Robustness of Kernel Learning Estimator with Respect to Data Perturbation</a>." Conditional accepted in __Mathematics of Operations Research__, 2026.
   
 2. &#9733; **Sainan Zhang**, Erick Delage, and Huifu Xu. "<a href="https://pubsonline.informs.org/doi/abs/10.1287/opre.2023.0247">Adaptive Preference Elicitation in Preference Robust CPT-Based Shortfall</a>." __Operations Research__, 2026. 
